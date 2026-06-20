@@ -1,7 +1,7 @@
 using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 
-namespace _2526_2221050640_BaiThi.Models
+namespace BaiThi.Models
 {
     public class PhongBan
     {

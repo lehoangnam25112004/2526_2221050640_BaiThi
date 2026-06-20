@@ -1,0 +1,53 @@
+@model BaiThi.ViewModels.PagedResult<PhongBan>
+
+<div class="d-flex justify-content-between mb-3">
+    <div>
+        Hiện <select id="pageSizeSelect" class="form-select d-inline-block w-auto">
+            @foreach (var size in new[] { 10, 20, 50 }) {
+                <option value="@size" selected="@(Model.PageSize == size)">@size</option>
+            }
+        </select> dòng
+    </div>
+    <button id="btnAddPhongBan" class="btn btn-primary">Thêm mới</button>
+</div>
+
+<table class="table table-bordered table-striped">
+    <thead class="table-dark">
+        <tr>
+            <th>ID</th>
+            <th>Tenphongban</th>
+            <th>MaPhongBan</th>
+            <th>Thao tác</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var item in Model.Items) {
+            <tr>
+                <td>@item.Id</td>
+                <td>@item.TenPhongBan</td>
+                <td>@item.MaPhongBan</td>
+                <td>
+                    <button class="btn btn-warning btn-sm btn-edit-PhongBan" data-id="@item.Id">Sửa</button>
+                    <button class="btn btn-danger btn-sm btn-delete-PhongBan" data-id="@item.Id">Xóa</button>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<ul class="pagination">
+    <li class="page-item @(Model.CurrentPage == 1 ? "disabled" : "")">
+        <a class="page-link pagination-link" data-page="@(Model.CurrentPage - 1)" href="#">Trước</a>
+    </li>
+
+    @for (int i = 1; i <= Model.TotalPages; i++) {
+        <li class="page-item @(i == Model.CurrentPage ? "active" : "")">
+            <a class="page-link pagination-link" data-page="@i" href="#">@i</a>
+        </li>
+    }
+
+    <li class="page-item @(Model.CurrentPage == Model.TotalPages ? "disabled" : "")">
+        <a class="page-link pagination-link" data-page="@(Model.CurrentPage + 1)" href="#">Sau</a>
+    </li>
+</ul>

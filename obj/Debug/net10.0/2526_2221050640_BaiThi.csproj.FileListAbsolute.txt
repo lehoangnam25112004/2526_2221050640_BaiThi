@@ -1,0 +1,10 @@
+D:\Project\2526_2221050640_BaiThi\obj\Debug\net10.0\2526_2221050640_BaiThi.csproj.AssemblyReference.cache
+D:\Project\2526_2221050640_BaiThi\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\Project\2526_2221050640_BaiThi\obj\Debug\net10.0\2526_2221050640_BaiThi.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\2526_2221050640_BaiThi\obj\Debug\net10.0\2526_2221050640_BaiThi.AssemblyInfoInputs.cache
+D:\Project\2526_2221050640_BaiThi\obj\Debug\net10.0\2526_2221050640_BaiThi.AssemblyInfo.cs
+D:\Project\2526_2221050640_BaiThi\obj\Debug\net10.0\2526_2221050640_BaiThi.csproj.CoreCompileInputs.cache
+D:\Project\2526_2221050640_BaiThi\obj\Debug\net10.0\2526_2221050640_BaiThi.MvcApplicationPartsAssemblyInfo.cache
+D:\Project\2526_2221050640_BaiThi\obj\Debug\net10.0\2526_2221050640_BaiThi.RazorAssemblyInfo.cache
+D:\Project\2526_2221050640_BaiThi\obj\Debug\net10.0\2526_2221050640_BaiThi.RazorAssemblyInfo.cs
+D:\Project\2526_2221050640_BaiThi\obj\Debug\net10.0\2526_2221050640_BaiThi.sourcelink.json

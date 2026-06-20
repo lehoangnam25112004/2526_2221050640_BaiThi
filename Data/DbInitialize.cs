@@ -1,7 +1,7 @@
 using Bogus;
-using 2526_2221050640_BaiThi.Models;
+using BaiThi.Models;
 
-namespace _2526_2221050640_BaiThi.Data
+namespace BaiThi.Data
 {
     public static class DbInitializer
     {
@@ -9,19 +9,19 @@ namespace _2526_2221050640_BaiThi.Data
         {
             context.Database.EnsureCreated();
 
-            if (context.BaiThucHanhs.Any())
+            if (context.PhongBans.Any())
                 return;
 
             var faker = new Faker<PhongBan>()
                 .RuleFor(x => x.TenPhongBan,
                     f => f.Company.CompanyName())
 
-                .RuleFor(x => x.MaPhongBan,
-                    f => f.Commerce.EAN8());
+                .RuleFor(x => x.TenPhongBan,
+                    f => f.Company.CompanyName());
 
             var items = faker.Generate(200);
 
-            context.BaiThucHanhs.AddRange(items);
+            context.PhongBans.AddRange(items);
             context.SaveChanges();
         }
     }

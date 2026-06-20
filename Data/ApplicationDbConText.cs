@@ -1,7 +1,7 @@
 using Microsoft.EntityFrameworkCore;
-using 2526_2221050640_BaiThi.Models;
+using BaiThi.Models;
 
-namespace _2526_2221050640_BaiThi.Data
+namespace BaiThi.Data
 {
     public class ApplicationDbContext : DbContext
     {

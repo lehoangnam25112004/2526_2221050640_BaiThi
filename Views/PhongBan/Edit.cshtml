@@ -1,0 +1,43 @@
+@model BaiThi.Models.PhongBan
+
+<div class="modal fade" id="editPhongBanModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header bg-warning">
+                <h5 class="modal-title">Cập nhật</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+
+            <form id="editPhongBanForm">
+                @Html.AntiForgeryToken()
+                <input type="hidden" asp-for="Id" />
+
+                <div class="modal-body">
+
+                   <div class="mb-3">
+                        <label asp-for="TenPhongBan" class="form-label">tenphongban</label>
+                        <input asp-for="TenPhongBan" class="form-control" placeholder="Nhập ten phong ban" />
+                        <span asp-validation-for="TenPhongBan" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="MaPhongBan" class="form-label">maphongban</label>
+                        <input asp-for="MaPhongBan" class="form-control" placeholder="Nhập ma phong ban" />
+                        <span asp-validation-for="MaPhongBan" class="text-danger"></span>
+                    </div>
+
+
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                        Hủy
+                    </button>
+                    <button type="submit" class="btn btn-warning">
+                        Cập nhật
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

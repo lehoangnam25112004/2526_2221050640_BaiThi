@@ -1,0 +1,53 @@
+@model BaiThi.Models.PhongBan
+
+<div class="modal fade" 
+     id="createPhongBanModal" 
+     tabindex="-1" 
+     aria-labelledby="createPhongBanModalLabel" 
+     aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header bg-primary text-white">
+                <h5 class="modal-title" id="createPhongBanModalLabel">
+                    Thêm mới
+                </h5>
+                <button type="button" 
+                        class="btn-close btn-close-white" 
+                        data-bs-dismiss="modal" 
+                        aria-label="Close">
+                </button>
+            </div>
+
+            <form id="createPhongBanForm">
+                @Html.AntiForgeryToken()
+                <div class="modal-body">
+
+                    <div class="mb-3">
+                        <label asp-for="TenPhongBan" class="form-label">tenphongban</label>
+                        <input asp-for="TenPhongBan" class="form-control" placeholder="Nhập ten phong ban" />
+                        <span asp-validation-for="TenPhongBan" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="MaPhongBan" class="form-label">maphongban</label>
+                        <input asp-for="MaPhongBan" class="form-control" placeholder="Nhập ma phong ban" />
+                        <span asp-validation-for="MaPhongBan" class="text-danger"></span>
+                    </div>
+
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                        Đóng
+                    </button>
+                    <button type="submit" class="btn btn-primary">
+                        Lưu 
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+<script src="~/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"></script>
