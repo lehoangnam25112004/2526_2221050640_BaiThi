@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("2526_2221050640_BaiThi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c9c5bb330d0bf3c159a5c1fe6f37c29fb5c63f1d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+074566ccb875b93ad111b57c6330e89aa9c0af0f")]
 [assembly: System.Reflection.AssemblyProductAttribute("2526_2221050640_BaiThi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("2526_2221050640_BaiThi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
