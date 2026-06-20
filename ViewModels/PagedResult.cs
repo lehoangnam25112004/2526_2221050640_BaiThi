@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 
-namespace BaiThi.ViewModels
+namespace _2526_2221050640_BaiThi.ViewModels
 {
     public class PagedResult<T>
     {

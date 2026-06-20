@@ -1,15 +1,15 @@
-function loadBaiThis(page = 1) {
+function loadPhongBans(page = 1) {
     currentPage = page;
 
     $.ajax({
-        url: '/BaiThi/GetBaiThis',
+        url: '/PhongBan/GetPhongBans',
         type: 'GET',
         data: {
             page: currentPage,
             pageSize: currentPageSize
         },
         beforeSend: function () {
-            $('#BaiThiTableContainer').html(`
+            $('#PhongBanTableContainer').html(`
                 <div class="text-center p-5">
                     <div class="spinner-border text-primary" role="status"></div>
                     <div class="mt-2">Đang tải danh sách ...</div>
@@ -17,10 +17,10 @@ function loadBaiThis(page = 1) {
             `);
         },
         success: function (response) {
-            $('#BaiThiTableContainer').html(response);
+            $('#PhongBanTableContainer').html(response);
         },
         error: function () {
-            $('#BaiThiTableContainer').html(`
+            $('#PhongBanTableContainer').html(`
                 <div class="alert alert-danger">Lỗi khi tải dữ liệu.</div>
             `);
         }
@@ -37,11 +37,11 @@ $(document).on('click', '.pagination-link', function (e) {
     }
 
     let page = $(this).data('page');
-    loadBaiThis(page);
+    loadPhongBans(page);
 });
 
 
 $(document).on('change', '#pageSizeSelect', function () {
     currentPageSize = $(this).val(); 
-    loadBaiThis(1); 
+    loadPhongBans(1); 
 });

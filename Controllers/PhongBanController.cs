@@ -1,10 +1,10 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using BaiThi.Data;
-using BaiThi.Models;
-using BaiThi.ViewModels;
+using _2526_2221050640_BaiThi.Data;
+using _2526_2221050640_BaiThi.Models;
+using _2526_2221050640_BaiThi.ViewModels;
 
-namespace BaiThi.Controllers
+namespace _2526_2221050640_BaiThi.Controllers
 {
     public class PhongBanController(ApplicationDbContext context) : Controller
     {

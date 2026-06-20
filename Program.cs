@@ -1,5 +1,5 @@
 using Microsoft.EntityFrameworkCore;
-using BaiThi.Data;
+using _2526_2221050640_BaiThi.Data;
 
 var builder = WebApplication.CreateBuilder(args);
 var connectionString = builder.Configuration.GetConnectionString("DefaultConnection");

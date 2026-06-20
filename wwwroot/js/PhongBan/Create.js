@@ -1,16 +1,16 @@
-$(document).on('click', '#btnAddBaiThi', function () {
-    $.get('/BaiThi/Create', function (res) {
+$(document).on('click', '#btnAddPhongBan', function () {
+    $.get('/PhongBan/Create', function (res) {
         $('#modalContainer').html(res);
-        new bootstrap.Modal($('#createBaiThiModal')[0]).show();
+        new bootstrap.Modal($('#createPhongBanModal')[0]).show();
     });
 });
 
-$(document).on('submit', '#createBaiThiForm', function (e) {
+$(document).on('submit', '#createPhongBanForm', function (e) {
     e.preventDefault();
-    $.post('/BaiThi/Create', $(this).serialize(), function (res) {
+    $.post('/PhongBan/Create', $(this).serialize(), function (res) {
         if (res.success) {
             $('.modal').modal('hide');
-            loadBaiThis(currentPage);
+            loadPhongBans(currentPage);
         } else { 
             $('#modalContainer').html(res); 
         }
